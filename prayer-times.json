@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "athan": {
-    "fajr": "5:23 AM",
-    "dhuhr": "1:20 PM",
+    "fajr": "5:24 AM",
+    "dhuhr": "11:52 AM",
     "asr": "2:32 PM",
     "maghrib": "4:55 PM",
     "isha": "6:04 PM"
   },
   "iqama": {
     "fajr": "5:45 AM",
-    "dhuhr": "1:20 PM",
+    "dhuhr": "1:15 PM",
     "asr": "3:00 PM",
     "maghrib": "5:00 PM",
     "isha": "7:00 PM"
   },
-  "sunrise": "6:49 AM",
+  "sunrise": "6:50 AM",
   "sunset": "4:48 PM",
-  "fetchedAt": "2026-12-04T23:11:06+00:00"
+  "fetchedAt": "2026-12-05T16:18:27+00:00"
 }
